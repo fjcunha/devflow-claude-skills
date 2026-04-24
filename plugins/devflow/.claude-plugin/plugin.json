@@ -1,0 +1,6 @@
+{
+  "name": "devflow",
+  "description": "Sistema multi-agentes para desenvolvimento de software — 7 agentes especializados, autopilot e quick commands para o ciclo completo do problema ao código.",
+  "version": "2.0.0",
+  "skills": "./skills"
+}

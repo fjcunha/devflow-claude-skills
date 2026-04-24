@@ -1,0 +1,14 @@
+{
+  "name": "devflow-marketplace",
+  "description": "Sistema multi-agentes para desenvolvimento de software — 7 agentes especializados, autopilot e quick commands como pure Claude Code skills. Sem CLI, sem npm, zero dependências.",
+  "owner": {
+    "name": "Evolve Labs",
+    "email": "hello@evolvelabs.cloud"
+  },
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": "./plugins/devflow"
+    }
+  ]
+}
